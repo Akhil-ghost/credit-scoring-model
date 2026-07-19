@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Data and large files
+audio_dataset/
+temp_voice_sample.wav
+
+# Staging folders
+credit_scoring_repo/
+
+# Streamlit cache/config
+.streamlit/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# Saved plots/caches
+.ipynb_checkpoints/
